@@ -1,0 +1,52 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/death_screen_layout" android:background="#d9000000" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent">
+    <ImageView android:layout_width="0dp" android:layout_height="0dp" android:src="@drawable/death_blood_top_decor" android:scaleType="centerCrop" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHeight_percent="0.2009" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent"/>
+    <ImageView android:layout_width="0dp" android:layout_height="0dp" android:src="@drawable/death_blood_bottom_decor" android:scaleType="centerCrop" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHeight_percent="0.3444" app:layout_constraintStart_toStartOf="parent"/>
+
+    <com.brevo.mobile.launcher.util.ColorizedTextView
+        android:id="@+id/deathTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/akrobat_extra_bold"
+        android:includeFontPadding="false"
+        android:text="@string/death_screen_death_title"
+        android:textAllCaps="true"
+        android:textSize="@dimen/_32sdp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.495"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.3" />
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/deathAnim"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:layout_marginTop="62dp"
+        android:adjustViewBounds="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/deathTitle"
+        app:layout_constraintHeight_percent="0.092"
+        app:layout_constraintHorizontal_bias="0.696"
+        app:layout_constraintStart_toStartOf="@+id/deathTitle"
+        app:layout_constraintTop_toTopOf="@+id/deathTitle"
+        app:layout_constraintVertical_bias="0.0"
+        app:lottie_autoPlay="true"
+        app:lottie_loop="true"
+        app:lottie_progress="0"
+        app:lottie_rawRes="@raw/death_scull" />
+
+    <com.brevo.mobile.launcher.util.ColorizedTextView android:textSize="@dimen/_10sdp" android:id="@+id/deathDescription" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_10sdp" android:text="@string/death_screen_death_description_murder_title" android:includeFontPadding="false" android:textAllCaps="true" android:fontFamily="@font/bebas_neue_expanded_bold" app:layout_constraintHeight_percent="0.077" app:layout_constraintStart_toStartOf="@+id/deathTitle" app:layout_constraintTop_toBottomOf="@+id/deathTitle" app:layout_constraintWidth_percent="0.3838"/>
+    <TextView android:id="@+id/deathInfoText" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" android:padding="@dimen/_6sdp" android:textColor="@color/white" android:textSize="@dimen/_9sdp" android:background="@drawable/death_screen_opacity_bg" android:fontFamily="@font/akrobat_bold" app:layout_constraintStart_toStartOf="@+id/deathDescription" app:layout_constraintEnd_toEndOf="@+id/loseConsciousnessBtn" app:layout_constraintTop_toBottomOf="@+id/deathInfoText"/>
+    <TextView android:textSize="@dimen/_10sdp" android:textColor="@color/white" android:gravity="center" android:id="@+id/callMedicBtn" android:background="@drawable/death_screen_red_btn" android:layout_width="0dp" android:layout_height="0dp" android:layout_marginTop="@dimen/_10sdp" android:text="@string/death_screen_call_btn_title" android:textAllCaps="true" android:fontFamily="@font/akrobat_extra_bold" app:layout_constraintHeight_percent="0.1074" app:layout_constraintStart_toStartOf="@+id/deathDescription" app:layout_constraintTop_toBottomOf="@+id/deathDescription" app:layout_constraintWidth_percent="0.1822"/>
+    <TextView android:textSize="@dimen/_9sdp" android:textColor="@color/white" android:gravity="center" android:id="@+id/waitMedicTxt" android:background="@drawable/death_screen_opacity_bg" android:layout_width="0dp" android:layout_height="0dp" android:text="@string/death_screen_plus_time_waiting_title" android:textAllCaps="true" android:fontFamily="@font/akrobat_extra_bold" app:layout_constraintEnd_toEndOf="@+id/callMedicBtn" app:layout_constraintHeight_percent="0.1092" app:layout_constraintStart_toStartOf="@+id/callMedicBtn" app:layout_constraintTop_toBottomOf="@+id/callMedicBtn" app:layout_constraintWidth_percent="0.1822"/>
+    <TextView android:textSize="@dimen/_10sdp" android:textColor="#52400a" android:gravity="center" android:id="@+id/loseConsciousnessBtn" android:background="@drawable/death_screen_gold_btn" android:layout_width="0dp" android:layout_height="0dp" android:layout_marginTop="@dimen/_10sdp" android:text="@string/death_screen_lose_consciousness_title" android:textAllCaps="true" android:fontFamily="@font/akrobat_extra_bold" android:layout_marginStart="@dimen/_10sdp" app:layout_constraintHeight_percent="0.1074" app:layout_constraintStart_toEndOf="@+id/callMedicBtn" app:layout_constraintTop_toBottomOf="@+id/deathDescription" app:layout_constraintWidth_percent="0.1822"/>
+    <TextView android:textSize="@dimen/_9sdp" android:textColor="@color/white" android:gravity="center" android:id="@+id/waitConsciousnessTxt" android:background="@drawable/death_screen_opacity_bg" android:layout_width="0dp" android:layout_height="0dp" android:text="@string/death_screen_sec_until_activation_title" android:textAllCaps="true" android:fontFamily="@font/akrobat_extra_bold" app:layout_constraintEnd_toEndOf="@+id/loseConsciousnessBtn" app:layout_constraintHeight_percent="0.1092" app:layout_constraintStart_toStartOf="@+id/loseConsciousnessBtn" app:layout_constraintTop_toBottomOf="@+id/loseConsciousnessBtn" app:layout_constraintWidth_percent="0.1822"/>
+    <TextView android:textSize="@dimen/_10sdp" android:textColor="@color/white" android:gravity="center" android:id="@+id/buyVip" android:background="@drawable/death_screen_buy_vip_bg" android:visibility="visible" android:layout_width="0dp" android:layout_height="0dp" android:layout_marginTop="@dimen/_17sdp" android:scaleType="fitXY" android:text="@string/death_screen_remove_waiting_title" android:textAllCaps="true" android:fontFamily="@font/akrobat_extra_bold" app:layout_constraintEnd_toEndOf="@+id/loseConsciousnessBtn" app:layout_constraintHeight_percent="0.096" app:layout_constraintStart_toStartOf="@+id/callMedicBtn" app:layout_constraintTop_toBottomOf="@+id/waitConsciousnessTxt"/>
+    <ImageView android:id="@+id/buyVipIc" android:visibility="visible" android:clickable="false" android:layout_width="0dp" android:layout_height="@dimen/_11sdp" android:src="@drawable/death_screen_buy_vip_ic" app:layout_constraintBottom_toBottomOf="@+id/buyVip" app:layout_constraintDimensionRatio="1:1" app:layout_constraintEnd_toEndOf="@+id/buyVip" app:layout_constraintHorizontal_bias="0.95" app:layout_constraintStart_toStartOf="@+id/buyVip" app:layout_constraintTop_toTopOf="@+id/buyVip"/>
+    <TextView android:textSize="@dimen/_10sdp" android:textColor="#ffd64e" android:id="@+id/boughtVipText" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="premium vip" android:textAllCaps="true" android:fontFamily="@font/akrobat_extra_bold" app:layout_constraintBottom_toBottomOf="@+id/boughtVipBg" app:layout_constraintEnd_toStartOf="@+id/boughtVipIc" app:layout_constraintStart_toStartOf="@+id/boughtVipBg" app:layout_constraintTop_toTopOf="@+id/boughtVipBg"/>
+    <ImageView android:id="@+id/boughtVipIc" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="@dimen/_11sdp" android:src="@drawable/death_screen_buy_vip_ic" android:adjustViewBounds="true" app:layout_constraintBottom_toBottomOf="@+id/boughtVipBg" app:layout_constraintEnd_toEndOf="@+id/boughtVipBg" app:layout_constraintStart_toEndOf="@+id/boughtVipText" app:layout_constraintTop_toTopOf="@+id/boughtVipBg"/>
+    <ImageView android:id="@+id/boughtVipBg" android:visibility="visible" android:layout_width="0dp" android:layout_height="wrap_content" android:src="@drawable/death_screen_bought_vip_bg" android:adjustViewBounds="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintWidth_percent="0.1593"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

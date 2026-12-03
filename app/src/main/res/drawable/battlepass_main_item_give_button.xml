@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="62dp"
+    android:width="190dp"
+    android:viewportWidth="190"
+    android:viewportHeight="62">
+    <path
+        android:fillColor="@drawable/_battlepass_main_item_give_button__0_res_0x7f08014e"
+        android:pathData="M180,-0C185.52,-0 190,4.48 190,10L190,52C190,57.52 185.52,62 180,62L10,62C4.48,62 -0,57.52 -0,52L-0,10C0,4.48 4.48,-0 10,-0L180,-0Z"/>
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M189.13,10L189.13,52C189.13,57.04 185.04,61.13 180,61.13L10,61.13C4.96,61.13 0.87,57.04 0.87,52L0.87,10C0.87,4.96 4.96,0.87 10,0.87L180,0.87C184.89,0.87 188.88,4.7 189.12,9.53L189.13,10Z"
+        android:strokeColor="#ffffff"
+        android:strokeWidth="1.732"
+        android:strokeAlpha="0.2"/>
+</vector>

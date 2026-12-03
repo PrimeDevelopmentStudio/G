@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="46dp"
+    android:width="214dp"
+    android:viewportWidth="214"
+    android:viewportHeight="46">
+    <path
+        android:fillColor="@drawable/_death_screen_suicide_bg__0_res_0x7f08028d"
+        android:pathData="M0.16,23C0.16,10.3 10.46,0 23.16,0H190.84C203.54,0 213.84,10.3 213.84,23C213.84,35.7 203.54,46 190.84,46H23.16C10.46,46 0.16,35.7 0.16,23Z"/>
+</vector>

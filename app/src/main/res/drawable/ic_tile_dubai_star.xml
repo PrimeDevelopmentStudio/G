@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Shadow -->
+    <path
+        android:fillColor="#2A1408"
+        android:fillAlpha="0.22"
+        android:pathData="M22,10h52a12,12 0 0 1 12,12v52a12,12 0 0 1 -12,12h-52a12,12 0 0 1 -12,-12v-52a12,12 0 0 1 12,-12z"/>
+
+    <!-- Main sand tile -->
+    <path
+        android:fillColor="#F6C45A"
+        android:pathData="M20,8h56a14,14 0 0 1 14,14v56a14,14 0 0 1 -14,14h-56a14,14 0 0 1 -14,-14v-56a14,14 0 0 1 14,-14z"/>
+
+    <!-- Inner vignette -->
+    <path
+        android:fillColor="#D9A441"
+        android:fillAlpha="0.32"
+        android:pathData="M24,12h48a12,12 0 0 1 12,12v48a12,12 0 0 1 -12,12h-48a12,12 0 0 1 -12,-12v-48a12,12 0 0 1 12,-12z"/>
+
+    <!-- Star glyph -->
+    <path
+        android:fillColor="#FFF6E7"
+        android:pathData="M48,26
+                          l6.5,13.4
+                          l14.8,2.2
+                          l-10.7,10.4
+                          l2.5,14.7
+                          l-13.1,-7
+                          l-13.1,7
+                          l2.5,-14.7
+                          l-10.7,-10.4
+                          l14.8,-2.2
+                          z"/>
+</vector>

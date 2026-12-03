@@ -1,0 +1,8 @@
+.downloads/
+.gradle/
+.kotlin/
+build/
+app/build/
+app/.cxx/
+local.properties
+*.apk

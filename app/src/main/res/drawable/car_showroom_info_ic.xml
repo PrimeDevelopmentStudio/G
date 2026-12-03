@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="41.0dip" android:width="41.0dip" android:viewportWidth="41.0" android:viewportHeight="41.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/car_showroom_info_ic__0" android:pathData="M13.72,15.048V16.839H17.218C18.138,16.839 18.735,17.852 18.321,18.711L14.118,27.426C11.863,32.103 12.958,38.522 17.966,38.704C23.366,38.899 28,35.157 28,32.511H26.513C26.066,35.197 20.414,36.988 19.67,34.302C19.075,32.153 24.975,20.57 28,15.048H13.72Z" />
+    <path android:fillColor="@drawable/car_showroom_info_ic__1" android:pathData="M28,7.304C28,10.393 25.604,12.897 22.648,12.897C19.693,12.897 17.297,10.393 17.297,7.304C17.297,4.215 19.693,1.711 22.648,1.711C25.604,1.711 28,4.215 28,7.304Z" />
+</vector>

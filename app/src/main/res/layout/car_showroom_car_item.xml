@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/car_showroom_car_item"
+    android:layout_width="@dimen/_104sdp"
+    android:layout_height="@dimen/_104sdp">
+
+    <ImageView
+        android:id="@+id/light_bg"
+        android:layout_width="0.0dip"
+        android:layout_height="0.0dip"
+        android:scaleType="fitXY"
+        android:src="@drawable/car_showroom_light_bg"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintHeight_percent="0.3298"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent" />
+
+    <TextView
+        android:id="@+id/model_name"
+        android:layout_width="0.0dip"
+        android:layout_height="0.0dip"
+        android:layout_marginLeft="@dimen/_7sdp"
+        android:layout_marginRight="@dimen/_7sdp"
+        android:ellipsize="end"
+        android:fontFamily="@font/akrobat_extra_bold"
+        android:gravity="center"
+        android:letterSpacing="0.005"
+        android:lineSpacingMultiplier="0.934"
+        android:maxLines="2"
+        android:text="Infernus V140Infernus V140Infernus V140Infernus V140"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_11sdp"
+        app:layout_constraintBottom_toBottomOf="@id/light_bg"
+        app:layout_constraintLeft_toLeftOf="@id/light_bg"
+        app:layout_constraintRight_toRightOf="@id/light_bg"
+        app:layout_constraintTop_toTopOf="@id/light_bg" />
+
+    <ImageView
+        android:id="@+id/car_ic"
+        android:layout_width="0.0dip"
+        android:layout_height="0.0dip"
+        app:layout_constraintHeight_percent="0.7922"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="42dp"
+    android:width="42dp"
+    android:viewportWidth="42"
+    android:viewportHeight="42">
+    <path
+        android:fillColor="@drawable/_bp_page_buy_prem_buyed_icon__0_res_0x7f080193"
+        android:pathData="M2.448,20.803C2.448,10.665 10.665,2.448 20.803,2.448H21.618C31.756,2.448 39.974,10.665 39.974,20.803C39.974,30.94 31.756,39.158 21.618,39.158H20.803C10.665,39.158 2.448,30.94 2.448,20.803Z"/>
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M13.868,21.286L18.275,26.106L27.969,15.501"
+        android:strokeColor="#fca832"
+        android:strokeWidth="3.0217"
+        android:strokeLineCap="round"/>
+</vector>

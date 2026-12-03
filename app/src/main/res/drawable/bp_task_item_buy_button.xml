@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="110dp"
+    android:width="465dp"
+    android:viewportWidth="465"
+    android:viewportHeight="110">
+    <path
+        android:fillColor="@drawable/_bp_task_item_buy_button__0_res_0x7f080195"
+        android:pathData="M444,-0C455.6,-0 465,9.4 465,21L465,89C465,100.6 455.6,110 444,110L21,110C9.4,110 -0,100.6 -0,89L-0,21C-0,9.4 9.4,-0 21,-0L444,-0Z"/>
+</vector>

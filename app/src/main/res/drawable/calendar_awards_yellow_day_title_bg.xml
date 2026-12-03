@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="38dp"
+    android:width="101dp"
+    android:viewportWidth="101"
+    android:viewportHeight="38">
+    <path
+        android:fillColor="@drawable/_calendar_awards_yellow_day_title_bg__0_res_0x7f0801c7"
+        android:pathData="M11.61,-0L89.77,-0A11,11 0,0 1,100.77 11L100.77,26.36A11,11 0,0 1,89.77 37.36L11.61,37.36A11,11 0,0 1,0.61 26.36L0.61,11A11,11 0,0 1,11.61 -0z"/>
+    <path
+        android:fillColor="#ffb223"
+        android:pathData="M11.61,-0L89.77,-0A11,11 0,0 1,100.77 11L100.77,26.36A11,11 0,0 1,89.77 37.36L11.61,37.36A11,11 0,0 1,0.61 26.36L0.61,11A11,11 0,0 1,11.61 -0z"/>
+</vector>

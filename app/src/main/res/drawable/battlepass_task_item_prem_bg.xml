@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="160dp"
+    android:width="1916dp"
+    android:viewportWidth="1916"
+    android:viewportHeight="160">
+    <path
+        android:fillColor="@drawable/_battlepass_task_item_prem_bg__0_res_0x7f080152"
+        android:pathData="M20.4,10L1895.6,10A20.4,20.4 0,0 1,1916 30.4L1916,129.6A20.4,20.4 0,0 1,1895.6 150L20.4,150A20.4,20.4 0,0 1,0 129.6L0,30.4A20.4,20.4 0,0 1,20.4 10z"/>
+</vector>

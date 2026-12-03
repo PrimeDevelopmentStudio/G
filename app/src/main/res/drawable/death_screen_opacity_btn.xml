@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="116dp"
+    android:width="350dp"
+    android:viewportWidth="350"
+    android:viewportHeight="116">
+    <path
+        android:fillColor="@drawable/_death_screen_opacity_btn__0_res_0x7f08028b"
+        android:pathData="M0 20c0-11.05 8.95-20 20-20h310c11.05 0 20 8.95 20 20v76c0 11.05-8.95 20-20 20h-310c-11.05 0-20-8.95-20-20z"/>
+</vector>

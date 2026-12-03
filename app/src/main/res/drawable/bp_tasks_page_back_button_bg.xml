@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="170dp"
+    android:width="276dp"
+    android:viewportWidth="276"
+    android:viewportHeight="170">
+    <path
+        android:fillColor="@drawable/_bp_tasks_page_back_button_bg__0_res_0x7f08019b"
+        android:pathData="M276,34L276,150C276,161.05 267.05,170 256,170L20,170C8.95,170 -0,161.05 -0,150L0,34L276,34Z"/>
+    <path
+        android:fillColor="@drawable/_bp_tasks_page_back_button_bg__1_res_0x7f08019c"
+        android:pathData="M276,150L276,-28.68C276,-29.41 275.41,-30 274.68,-30C273.95,-30 273.35,-29.41 273.36,-28.67L273.89,147.88C273.89,159.88 266.13,167.95 253.88,167.95L77.03,167.95C76.46,167.95 76,168.4 76,168.97C76,169.54 76.46,170 77.03,170L256,170C267.05,170 276,161.05 276,150Z"/>
+    <path
+        android:fillColor="@drawable/_bp_tasks_page_back_button_bg__2_res_0x7f08019d"
+        android:pathData="M-0,150L-0,-28.68C-0,-29.41 0.59,-30 1.32,-30C2.05,-30 2.65,-29.41 2.64,-28.67L2.11,147.88C2.11,159.88 9.87,167.95 22.11,167.95L198.97,167.95C199.54,167.95 200,168.4 200,168.97C200,169.54 199.54,170 198.97,170L20,170C8.95,170 -0,161.05 -0,150Z"/>
+</vector>

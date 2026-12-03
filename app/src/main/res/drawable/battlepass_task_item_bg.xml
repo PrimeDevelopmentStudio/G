@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="138dp"
+    android:width="1916dp"
+    android:viewportWidth="1916"
+    android:viewportHeight="138">
+    <path
+        android:fillColor="#272727"
+        android:pathData="M20.4,-1L1895.6,-1A20.4,20.4 0,0 1,1916 19.4L1916,118.6A20.4,20.4 0,0 1,1895.6 139L20.4,139A20.4,20.4 0,0 1,0 118.6L0,19.4A20.4,20.4 0,0 1,20.4 -1z"/>
+    <path
+        android:fillColor="@drawable/_battlepass_task_item_bg__0_res_0x7f080150"
+        android:pathData="M20.4,139.2L202.9,139.2C203.6,139.2 204.2,138.6 204.2,137.9C204.2,137.1 203.6,136.5 202.9,136.5L22.6,137.1C10.3,137.1 2.1,129.2 2.1,116.7L2.1,-64C2.1,-64.5 1.6,-65 1,-65C0.5,-65 0,-64.5 0,-64L0,118.8C-0,130.1 9.1,139.2 20.4,139.2Z"/>
+    <path
+        android:fillColor="@drawable/_battlepass_task_item_bg__1_res_0x7f080151"
+        android:pathData="M1895.1,-1.2L1712.7,-1.2C1711.9,-1.2 1711.3,-0.6 1711.3,0.1C1711.3,0.9 1711.9,1.5 1712.7,1.5L1893,0.9C1905.2,0.9 1913.5,8.8 1913.5,21.3L1913.5,202C1913.5,202.5 1913.9,203 1914.5,203C1915.1,203 1915.6,202.5 1915.6,202L1915.6,19.2C1915.6,7.9 1906.4,-1.2 1895.1,-1.2Z"/>
+</vector>

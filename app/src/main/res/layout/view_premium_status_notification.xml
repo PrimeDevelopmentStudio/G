@@ -1,0 +1,84 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/taxiNotificationRoot" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_gravity="center_horizontal|bottom" android:paddingStart="@dimen/taxi_notification_screen_padding" android:paddingTop="8dp" android:paddingEnd="@dimen/taxi_notification_screen_padding" android:paddingBottom="@dimen/taxi_notification_bottom_padding">
+
+    <FrameLayout
+        android:id="@+id/taxiNotificationShadow"
+        android:layout_width="290dp"
+        android:layout_height="63dp"
+        android:layout_gravity="center_horizontal|bottom"
+        android:background="@drawable/bg_taxi_notification_outer_glow_success"
+        android:padding="2dp">
+
+        <LinearLayout
+            android:id="@+id/taxiNotificationCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_taxi_notification_success"
+            android:gravity="center_vertical"
+            android:minHeight="74dp"
+            android:orientation="horizontal"
+            android:paddingStart="12dp"
+            android:paddingTop="8dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="8dp">
+
+            <FrameLayout
+                android:id="@+id/taxiNotificationIconWrap"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_marginEnd="12dp"
+                android:background="@drawable/bg_taxi_success_icon_holder">
+
+                <ImageView
+                    android:id="@+id/taxiNotificationIcon"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@string/taxi_notification_icon"
+                    android:src="@drawable/ic_taxi_success_check" />
+            </FrameLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center_vertical"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/taxiNotificationTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:fontFamily="sans-serif-medium"
+                    android:maxLines="1"
+                    android:text="Brevo"
+                    android:gravity="center"
+                    android:textColor="@color/taxi_notification_text"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/taxiNotificationSubtitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:alpha="0.80"
+                    android:fontFamily="sans-serif"
+                    android:maxLines="1"
+                    android:text="Brevo"
+                    android:textColor="@color/taxi_notification_subtext"
+                    android:textSize="11sp"
+                    android:visibility="gone" />
+
+                <ProgressBar
+                    android:id="@+id/taxiNotificationProgress"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="4dp"
+                    android:layout_marginTop="8dp"
+                    android:max="1000"
+                    android:progress="1000"
+                    android:progressDrawable="@drawable/progress_taxi_success" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+</FrameLayout>

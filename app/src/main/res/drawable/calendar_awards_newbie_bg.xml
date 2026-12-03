@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="1080dp"
+    android:width="1920dp"
+    android:viewportWidth="1920"
+    android:viewportHeight="1080">
+    <group>
+        <clip-path android:pathData="M0,0h1920v1080h-1920z"/>
+        <path
+            android:fillColor="@drawable/_calendar_awards_newbie_bg__0_res_0x7f0801b6"
+            android:pathData="M0,0h1920v1080h-1920z"/>
+        <group>
+            <clip-path android:pathData="M0,0h1920v1080h-1920z"/>
+            <group>
+                <clip-path android:pathData="M0,0h1920v1080h-1920z"/>
+                <path
+                    android:fillColor="#00000000"
+                    android:pathData="M1262.3,1197.5C1167.1,1324.4 857.8,1424.8 715,1459.1L635.7,1517.2L2177.1,1535.7L2452,29.7L582.9,-512C259.4,-311.2 -347.7,136.4 -189.1,320.3C9.2,550.2 418.9,663.8 498.3,571.3C577.6,478.8 485,-657.3 635.7,-31.1C786.4,595.1 1169.8,682.3 582.9,780.1C-4.1,877.8 -19.9,568.7 -189.1,497.3C-358.3,426 -625.3,954.4 -501.1,1025.8C-376.8,1097.1 376.6,1295.3 165.1,1295.3C-46.4,1295.3 -109.8,1646.7 48.8,1585.9C207.4,1525.2 1138.1,1131.5 522.1,1197.5C-93.9,1263.6 -395.3,795.9 -189.1,875.2C17.1,954.4 1019.1,1110.3 992.6,846.1C966.2,581.9 1569,93.1 1891.5,449.8C2214.1,806.5 1896.8,1142 1804.3,1057.5C1711.8,972.9 1381.3,1039 1262.3,1197.5Z"
+                    android:strokeColor="#ffffff"
+                    android:strokeWidth="4"
+                    android:strokeAlpha="0.05"/>
+            </group>
+        </group>
+        <group>
+            <clip-path android:pathData="M459,-174.1h1002v648.7h-1002z"/>
+            <path
+                android:fillColor="@drawable/_calendar_awards_newbie_bg__1_res_0x7f0801b7"
+                android:pathData="M625.2,-43.6h682v1547.3h-682z"
+                android:fillAlpha="0.94"/>
+            <path
+                android:fillColor="@drawable/_calendar_awards_newbie_bg__2_res_0x7f0801b8"
+                android:pathData="M739.7,-43.6h439.8v1547.1h-439.8z"
+                android:fillAlpha="0.94"/>
+            <path
+                android:fillColor="@drawable/_calendar_awards_newbie_bg__3_res_0x7f0801b9"
+                android:pathData="M872.1,-43.6h175.1v1547.1h-175.1z"
+                android:fillAlpha="0.94"/>
+            <path
+                android:fillColor="@drawable/_calendar_awards_newbie_bg__4_res_0x7f0801ba"
+                android:pathData="M507,-43.6h904.8v1547.3h-904.8z"
+                android:fillAlpha="0.34"/>
+        </group>
+        <path
+            android:fillColor="@drawable/_calendar_awards_newbie_bg__5_res_0x7f0801bb"
+            android:pathData="M506,0h906v105h-906z"/>
+    </group>
+</vector>

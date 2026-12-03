@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="41dp"
+    android:width="41dp"
+    android:viewportWidth="41"
+    android:viewportHeight="41">
+    <path
+        android:fillColor="@drawable/_bp_task_item_exp_icon__0_res_0x7f080197"
+        android:pathData="M11.038,0.89L29.499,0.89A10.767,10.767 0,0 1,40.267 11.657L40.267,30.119A10.767,10.767 0,0 1,29.499 40.886L11.038,40.886A10.767,10.767 0,0 1,0.271 30.119L0.271,11.657A10.767,10.767 0,0 1,11.038 0.89z"/>
+    <path
+        android:fillColor="#60492a"
+        android:pathData="M20.585,31.526H16.951L14.34,25.254L11.729,31.526H8.095L12.564,21.782L8.364,12.683H11.971L14.34,18.39L16.709,12.683H20.316L16.117,21.782L20.585,31.526ZM27.808,12.683C31.604,12.683 33.838,14.998 33.838,18.955C33.838,22.913 31.604,25.201 27.808,25.201H25.897V31.526H22.586V12.683H27.808ZM27.781,22.078C29.558,22.078 30.446,21.028 30.446,18.955C30.446,16.883 29.558,15.833 27.781,15.833H25.897V22.078H27.781Z"/>
+</vector>

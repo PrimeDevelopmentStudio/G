@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="38dp"
+    android:width="102dp"
+    android:viewportWidth="102"
+    android:viewportHeight="38">
+    <path
+        android:fillColor="@drawable/_calendar_awards_purple_day_title_bg__0_res_0x7f0801c2"
+        android:pathData="M11.76,0L90.18,0A11,11 0,0 1,101.18 11L101.18,26.45A11,11 0,0 1,90.18 37.45L11.76,37.45A11,11 0,0 1,0.76 26.45L0.76,11A11,11 0,0 1,11.76 0z"/>
+</vector>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="240dp"
+    android:width="223dp"
+    android:viewportWidth="223"
+    android:viewportHeight="240">
+    <path
+        android:fillColor="@drawable/_calendar_awards_orange_day_bg__0_res_0x7f0801bc"
+        android:pathData="M0,17.65C0,7.9 7.92,0 17.7,0H205.3C215.08,0 223,7.9 223,17.65V222.35C223,232.1 215.08,240 205.3,240H17.7C7.92,240 0,232.1 0,222.35V17.65Z"/>
+    <group>
+        <clip-path android:pathData="M0,17.65C0,7.9 7.92,-0 17.7,-0H205.3C215.08,-0 223,7.9 223,17.65V222.35C223,232.1 215.08,240 205.3,240H17.7C7.92,240 0,232.1 0,222.35V17.65ZM0,17.65C0,7.9 7.92,-0 17.7,-0H205.3C215.08,-0 223,7.9 223,17.65V222.35C223,232.1 215.08,240 205.3,240H17.7C7.92,240 0,232.1 0,222.35V17.65ZM0,17.65C0,7.9 7.92,-0 17.7,-0H205.3C215.08,-0 223,7.9 223,17.65V222.35C223,232.1 215.08,240 205.3,240H17.7C7.92,240 0,232.1 0,222.35V17.65Z"/>
+        <path
+            android:fillColor="@drawable/_calendar_awards_orange_day_bg__1_res_0x7f0801bd"
+            android:pathData="M223.27,0.84V222.69C223.27,232.44 215.36,240.35 205.6,240.35H-1.41L223.27,0.84Z"
+            android:fillAlpha="0.25"/>
+    </group>
+    <path
+        android:fillColor="@drawable/_calendar_awards_orange_day_bg__2_res_0x7f0801be"
+        android:pathData="M205.3,3.53H17.7C9.88,3.53 3.54,9.85 3.54,17.65V222.35C3.54,230.15 9.88,236.47 17.7,236.47H205.3C213.12,236.47 219.46,230.15 219.46,222.35V17.65C219.46,9.85 213.12,3.53 205.3,3.53ZM17.7,0C7.92,0 0,7.9 0,17.65V222.35C0,232.1 7.92,240 17.7,240H205.3C215.08,240 223,232.1 223,222.35V17.65C223,7.9 215.08,0 205.3,0H17.7Z"
+        android:fillType="evenOdd"/>
+</vector>

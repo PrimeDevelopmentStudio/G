@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- SText Text Text TabLayout -->
+    <style name="tab_layout_title" parent="@android:style/TextAppearance.Widget.TabWidget">
+        <item name="android:fontFamily">@font/montserrat_bold</item>
+    </style>
+
+    <!-- SText Text TextView -->
+    <style name="MyTextViewTheme" parent="@android:style/Widget.TextView">
+        <item name="android:textColorPrimary">@color/white</item>
+        <item name="android:textColorSecondary">@color/white</item>
+        <item name="android:textColorHint">@color/white</item>
+        <item name="android:textColorTertiary">@color/white</item>
+    </style>
+
+    <!-- GText Text Text -->
+    <style name="Theme.AppCompat.Light.NoActionBar.FullScreen" parent="@style/Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="colorAccent">#ff0000ee</item>
+    </style>
+
+    <!-- TText Text -->
+    <style name="MontserratRegular14sp">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:fontFamily">@font/montserrat_regular</item>
+    </style>
+
+    <style name="MontserratRegular12sp">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:fontFamily">@font/montserrat_regular</item>
+    </style>
+    <style name="SampKeyboardEditText" parent="@style/Widget.AppCompat.EditText">
+        <item name="android:textColorHighlight">#40ffffff</item>
+        <item name="android:textSelectHandleLeft">@drawable/samp_custom_text_select_handle_left</item>
+        <item name="android:textSelectHandleRight">@drawable/samp_custom_text_select_handle_right</item>
+        <item name="android:textSelectHandle">@drawable/samp_custom_text_select_handle</item>
+        <item name="android:textCursorDrawable">@drawable/samp_custom_cursor</item>
+    </style>
+    <style name="CarColorSwatch">
+        <item name="android:layout_width">@dimen/_18sdp</item>
+        <item name="android:layout_height">@dimen/_18sdp</item>
+
+        <!-- “Text” -->
+        <item name="android:background">@drawable/bg_color_swatch_circle</item>
+
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+
+        <!-- Text Text GridLayout -->
+        <item name="android:layout_marginStart">@dimen/_4sdp</item>
+        <item name="android:layout_marginTop">@dimen/_4sdp</item>
+    </style>
+
+    <style name="HudInfoText">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">#ECECEC</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:shadowColor">#66000000</item>
+        <item name="android:shadowDx">1</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">1</item>
+    </style>
+    <style name="HudSmallRoundBtn">
+        <item name="android:layout_width">42dp</item>
+        <item name="android:layout_height">42dp</item>
+        <item name="android:background">@drawable/bg_circle_mid_v2</item>
+    </style>
+
+
+    <style name="HudInfoTextV4">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">#F0F0F0</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:lineSpacingExtra">-1sp</item>
+        <item name="android:shadowColor">#88000000</item>
+        <item name="android:shadowDx">1</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">1</item>
+    </style>
+    <style name="HudTopRoundBtnV4">
+        <item name="android:layout_width">40dp</item>
+        <item name="android:layout_height">40dp</item>
+        <item name="android:background">@drawable/bg_top_round_btn_v8</item>
+    </style>
+    <style name="HudTopRoundBtnV8">
+        <item name="android:layout_width">38dp</item>
+        <item name="android:layout_height">38dp</item>
+        <item name="android:background">@drawable/bg_top_round_btn_v8</item>
+    </style>
+
+    <style name="HudActionBtn">
+        <item name="android:layout_width">38dp</item>
+        <item name="android:layout_height">38dp</item>
+        <item name="android:background">@drawable/bg_speed_action_btn_v1</item>
+    </style>
+</resources>

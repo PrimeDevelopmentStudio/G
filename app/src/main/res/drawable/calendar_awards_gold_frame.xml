@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="240dp"
+    android:width="222dp"
+    android:viewportWidth="222"
+    android:viewportHeight="240">
+    <path
+        android:fillColor="#ffb223"
+        android:pathData="M204.38,3.53H17.62C9.83,3.53 3.52,9.85 3.52,17.65V222.35C3.52,230.15 9.83,236.47 17.62,236.47H204.38C212.17,236.47 218.48,230.15 218.48,222.35V17.65C218.48,9.85 212.17,3.53 204.38,3.53ZM17.62,0C7.89,0 0,7.9 0,17.65V222.35C0,232.1 7.89,240 17.62,240H204.38C214.11,240 222,232.1 222,222.35V17.65C222,7.9 214.11,0 204.38,0H17.62Z"
+        android:fillType="evenOdd"/>
+    <path
+        android:fillColor="@drawable/_calendar_awards_gold_frame__0_res_0x7f0801b3"
+        android:pathData="M3.53,17.71C3.53,9.93 9.84,3.62 17.62,3.62H204.38C212.17,3.62 218.48,9.93 218.48,17.71V71.28H3.53V17.71Z"/>
+</vector>

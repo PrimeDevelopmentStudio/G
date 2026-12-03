@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/hudRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/transparent"
+    tools:ignore="ContentDescription">
+
+    <FrameLayout
+        android:id="@+id/minimapWrap"
+        android:layout_width="106dp"
+        android:layout_height="106dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:clipToOutline="true"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop" />
+
+        <ImageView
+            android:layout_width="16dp"
+            android:layout_height="22dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="-10dp"
+            />
+
+        <TextView
+            android:layout_width="60dp"
+            android:layout_height="38dp"
+            android:layout_gravity="start|bottom"
+            android:layout_marginStart="6dp"
+            android:layout_marginBottom="10dp"
+            android:gravity="center"
+            android:paddingTop="2dp"
+            android:text=""
+            android:textColor="#F8F8F3"
+            android:textSize="10sp"
+            android:textStyle="bold" />
+
+        <FrameLayout
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_gravity="end|center_vertical"
+            android:layout_marginEnd="-10dp">
+
+            <ImageView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_gravity="center"
+              />
+        </FrameLayout>
+    </FrameLayout>
+
+    <FrameLayout
+        android:id="@+id/minimapExpandBtn"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_marginStart="9dp"
+        android:layout_marginTop="2dp"
+        app:layout_constraintStart_toEndOf="@id/minimapWrap"
+        app:layout_constraintTop_toTopOf="@id/minimapWrap">
+
+        <ImageView
+            android:layout_width="13dp"
+            android:layout_height="13dp"
+            android:layout_gravity="center" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:id="@+id/infoWrap"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="12dp"
+        android:orientation="vertical"
+        app:layout_constraintEnd_toStartOf="@id/topRightGroup"
+        app:layout_constraintStart_toEndOf="@id/minimapExpandBtn"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            style="@style/HudInfoText"
+            android:text="" />
+
+        <TextView
+            style="@style/HudInfoText"
+            android:text="" />
+
+        <TextView
+            style="@style/HudInfoText"
+            android:text="" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/topRightGroup"
+        android:layout_width="wrap_content"
+        android:layout_height="42dp"
+        android:layout_marginTop="14dp"
+        android:layout_marginEnd="14dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <FrameLayout
+            style="@style/HudTopRoundBtnV8"
+            android:layout_marginEnd="8dp">
+
+            <ImageView
+                android:layout_width="15dp"
+                android:layout_height="15dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_hud_calendar" />
+        </FrameLayout>
+
+        <FrameLayout
+            style="@style/HudTopRoundBtnV8"
+            android:layout_marginEnd="8dp">
+
+            <ImageView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_hud_chop" />
+        </FrameLayout>
+
+        <FrameLayout
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/bg_circle_yellow_v8">
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_hud_menu" />
+        </FrameLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/moneyWrap"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="14dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/topRightGroup">
+
+        <TextView
+            android:id="@+id/tvHudMoney"
+            android:layout_width="90dp"
+            android:layout_height="34dp"
+            android:background="@drawable/bg_money_capsule_v8"
+            android:gravity="center"
+            android:text="5 900"
+            android:textColor="#F7F7F7"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <FrameLayout
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:layout_marginStart="8dp"
+            android:background="@drawable/bg_circle_green_v8">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="+"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+        </FrameLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/foodWrap"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="22dp"
+        android:orientation="vertical"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/moneyWrap">
+
+        <LinearLayout
+            android:id="@+id/eatRow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_marginEnd="6dp"
+                android:src="@drawable/ic_hud_eat" />
+
+            <View
+                android:id="@+id/eatBar"
+                android:layout_width="88dp"
+                android:layout_height="7dp"
+                android:background="@drawable/bg_food_line_v8" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/healthRow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_marginEnd="6dp"
+                android:src="@drawable/ic_hud_health" />
+
+            <View
+                android:id="@+id/healthBar"
+                android:layout_width="88dp"
+                android:layout_height="7dp"
+                android:background="@drawable/bg_hp_line_v8" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/armourRow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_marginEnd="6dp"
+                android:src="@drawable/ic_hud_armour" />
+
+            <View
+                android:id="@+id/armourBar"
+                android:layout_width="88dp"
+                android:layout_height="7dp"
+                android:background="@drawable/bg_armor_line_v8" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/playerInfoWrap"
+        android:layout_width="wrap_content"
+        android:layout_height="38dp"
+        android:layout_marginStart="14dp"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/background_disabled_car"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="10dp"
+        android:paddingEnd="12dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <TextView
+            android:id="@+id/tvPlayerTag"
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:gravity="center"
+            android:background="@drawable/logo_oasis"
+            android:textColor="#FFC726"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvPlayerName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Makariy_Mishin"
+                android:textColor="#ECECEC"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvPlayerInfo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:alpha="0.8"
+                android:text="ID 270 28.03.2026 18:16"
+                android:textColor="#D0D0D0"
+                android:textSize="8sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

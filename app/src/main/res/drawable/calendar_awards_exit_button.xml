@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="126dp"
+    android:width="126dp"
+    android:viewportWidth="126"
+    android:viewportHeight="126">
+    <path
+        android:fillColor="@drawable/_calendar_awards_exit_button__0_res_0x7f0801b2"
+        android:pathData="M126,83.29V0H0V126H83.29C106.88,126 126,106.88 126,83.29Z"/>
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M84.49,83.64L41.64,41.64M42.07,83.64L84.92,41.64"
+        android:strokeColor="#ffd6d6"
+        android:strokeWidth="8.9091"
+        android:strokeLineCap="round"/>
+</vector>

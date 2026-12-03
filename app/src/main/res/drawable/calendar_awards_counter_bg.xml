@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="41dp"
+    android:width="124dp"
+    android:viewportWidth="124"
+    android:viewportHeight="41">
+    <path
+        android:fillColor="@drawable/_calendar_awards_counter_bg__0_res_0x7f0801b1"
+        android:pathData="M0,18C0,8.06 8.06,0 18,0H106C115.94,0 124,8.06 124,18V41H0V18Z"/>
+</vector>

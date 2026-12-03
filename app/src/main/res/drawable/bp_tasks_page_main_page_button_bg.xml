@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="110dp"
+    android:width="349dp"
+    android:viewportWidth="349"
+    android:viewportHeight="110">
+    <path
+        android:fillColor="@drawable/_bp_tasks_page_main_page_button_bg__0_res_0x7f0801a9"
+        android:pathData="M327,-0C339.15,-0 349,9.85 349,22L349,88C349,100.15 339.15,110 327,110L22,110C9.85,110 -0,100.15 -0,88L-0,22C-0,9.85 9.85,-0 22,-0L327,-0Z"/>
+</vector>

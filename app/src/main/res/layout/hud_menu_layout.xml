@@ -1,0 +1,604 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/menuLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/transparent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/content_wrap"
+        android:layout_width="622dp"
+        android:layout_height="336dp"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:paddingBottom="14dp"
+        app:layout_constrainedWidth="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="1.0"
+        app:layout_constraintWidth_default="wrap">
+
+        <!-- KRESTIK SPRAVA -->
+        <ImageView
+            android:id="@+id/btn_close_phone"
+            android:layout_width="54dp"
+            android:layout_height="45dp"
+            android:layout_marginTop="116dp"
+            android:layout_marginEnd="1dp"
+            android:contentDescription="@null"
+            android:padding="6dp"
+            android:src="@android:drawable/ic_delete"
+            android:tint="@android:color/white"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- ====== MAGAZIN (Text) ====== -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/container_store_simple"
+            android:layout_width="118dp"
+            android:layout_height="132dp"
+            android:clickable="true"
+            android:clipToOutline="true"
+            android:focusable="true"
+            app:layout_constraintBottom_toBottomOf="@+id/container_calendar"
+            app:layout_constraintTop_toTopOf="@+id/container_calendar"
+            tools:layout_editor_absoluteX="37dp">
+
+            <ImageView
+                android:id="@+id/btn_store"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:adjustViewBounds="true"
+                android:contentDescription="@null"
+                android:scaleType="fitXY"
+                android:src="@drawable/image_phone_donate_store"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/container_stock"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/background_phone_container_stock"
+                android:paddingLeft="8dp"
+                android:paddingTop="5dp"
+                android:paddingRight="8dp"
+                android:paddingBottom="5dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <TextView
+                    android:id="@+id/current_stock"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/akrobat_extrabold"
+                    android:text="AKTsIYa"
+                    android:textAllCaps="true"
+                    android:textColor="@color/white"
+                    android:textSize="10sp" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <TextView
+            android:id="@+id/tv_magaz_simple"
+            android:layout_width="113dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:fontFamily="@font/akrobat_bold"
+            android:gravity="center"
+            android:text="Brevo"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            app:layout_constraintStart_toStartOf="@+id/container_store_simple"
+            app:layout_constraintTop_toBottomOf="@+id/container_store_simple" />
+
+
+        <!-- ====== STATISTIKA (Text Text, Text Text) ====== -->
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/container_calendar"
+            android:layout_width="118dp"
+            android:layout_height="132dp"
+            android:layout_marginStart="68dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/background_calendar_phone"
+            android:clipToOutline="true"
+            app:layout_constraintStart_toEndOf="@+id/container_store_simple"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <com.brevo.mobile.game.ui.phone.ArcProgressView
+                android:id="@+id/arc_exp"
+                android:layout_width="105dp"
+                android:layout_height="88dp"
+                app:apv_progress="0.45"
+                app:apv_progressColor="#CFCFCF"
+                app:apv_startAngle="180"
+                app:apv_strokeWidth="10dp"
+                app:apv_sweepAngle="180"
+                app:apv_trackColor="#5A5A5A"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintDimensionRatio="1:1"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHeight_default="percent"
+                app:layout_constraintHeight_percent="0.95"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintWidth_default="percent"
+                app:layout_constraintWidth_percent="0.95" />
+
+            <TextView
+                android:id="@+id/tv_title_experience"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/akrobat_bold"
+                android:text="EXP"
+                android:textAllCaps="true"
+                android:textColor="@color/white"
+                android:textSize="13sp"
+                app:layout_constraintBottom_toTopOf="@+id/tv_current_experience"
+                app:layout_constraintEnd_toEndOf="@id/arc_exp"
+                app:layout_constraintStart_toStartOf="@id/arc_exp"
+                app:layout_constraintTop_toTopOf="@id/arc_exp"
+                app:layout_constraintVertical_bias="0.583" />
+
+            <TextView
+                android:id="@+id/tv_current_experience"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="40dp"
+                android:fontFamily="@font/akrobat_bold"
+                android:text="0 / 8"
+                android:textColor="@color/white"
+                android:textSize="10sp"
+                app:layout_constraintEnd_toEndOf="@+id/tv_title_experience"
+                app:layout_constraintHorizontal_bias="1.0"
+                app:layout_constraintStart_toStartOf="@+id/tv_title_experience"
+                app:layout_constraintTop_toTopOf="@+id/arc_exp" />
+
+            <TextView
+                android:id="@+id/tv_current_level"
+                android:layout_width="22dp"
+                android:layout_height="25dp"
+                android:fontFamily="@font/akrobat_extra_bold"
+                android:gravity="center"
+                android:text="2"
+                android:textColor="@color/white"
+                android:textSize="22sp"
+                app:layout_constraintBottom_toTopOf="@+id/tv_day_of_week"
+                app:layout_constraintEnd_toEndOf="@+id/tv_current_experience"
+                app:layout_constraintStart_toStartOf="@+id/tv_current_experience"
+                app:layout_constraintTop_toBottomOf="@+id/tv_current_experience" />
+
+            <TextView
+                android:id="@+id/tv_day_of_week"
+                android:layout_width="66dp"
+                android:layout_height="18dp"
+                android:layout_marginStart="8dp"
+                android:layout_marginBottom="6dp"
+                android:fontFamily="@font/akrobat_extra_bold"
+                android:text="SREDA"
+                android:textAllCaps="true"
+                android:textColor="#ff4539"
+                android:textSize="15sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/tv_day_of_month"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <TextView
+                android:id="@+id/tv_day_of_month"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:fontFamily="@font/akrobat_bold"
+                android:text="18.02"
+                android:textAllCaps="true"
+                android:textColor="@color/white"
+                android:textSize="15sp"
+                app:layout_constraintBottom_toBottomOf="@+id/tv_day_of_week"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <TextView
+            android:id="@+id/tv_calendar"
+            android:layout_width="113dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:fontFamily="@font/akrobat_bold"
+            android:gravity="center"
+            android:text="Brevo"
+            android:textColor="@color/white"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="@+id/container_calendar"
+            app:layout_constraintTop_toBottomOf="@+id/container_calendar" />
+
+
+        <!-- PText Text 2x2 -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/grid_2x2_right"
+            android:layout_width="228dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp"
+            app:layout_constraintBottom_toTopOf="@+id/quick_row_5"
+            app:layout_constraintEnd_toEndOf="@+id/quick_row_5"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <!-- MText -->
+            <LinearLayout
+                android:id="@+id/tile_market"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="vertical"
+                app:layout_constraintEnd_toStartOf="@+id/tile_bank"
+                app:layout_constraintHorizontal_weight="1"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageView
+                    android:id="@+id/btn_market"
+                    android:layout_width="46dp"
+                    android:layout_height="46dp"
+                    android:contentDescription="@null"
+                    android:src="@drawable/image_navigation_market" />
+
+                <TextView
+                    android:id="@+id/tv_market"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:gravity="center"
+                    android:includeFontPadding="false"
+                    android:text="Brevo"
+                    android:textColor="#FFFFFF"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <!-- BText -->
+            <LinearLayout
+                android:id="@+id/tile_bank"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="vertical"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_weight="1"
+                app:layout_constraintStart_toEndOf="@+id/tile_market"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageView
+                    android:id="@+id/btn_bank"
+                    android:layout_width="46dp"
+                    android:layout_height="46dp"
+                    android:contentDescription="@null"
+                    android:src="@drawable/image_navigation_bank" />
+
+                <TextView
+                    android:id="@+id/tv_bank"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:gravity="center"
+                    android:includeFontPadding="false"
+                    android:text="Brevo"
+                    android:textColor="#FFFFFF"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <!-- NText -->
+            <LinearLayout
+                android:id="@+id/tile_nav"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center"
+                android:orientation="vertical"
+                app:layout_constraintEnd_toStartOf="@+id/tile_jobs"
+                app:layout_constraintHorizontal_weight="1"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/tile_market">
+
+                <ImageView
+                    android:id="@+id/btn_nav"
+                    android:layout_width="46dp"
+                    android:layout_height="46dp"
+                    android:contentDescription="@null"
+                    android:src="@drawable/image_navigation_navigator" />
+
+                <TextView
+                    android:id="@+id/tv_nav"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:gravity="center"
+                    android:includeFontPadding="false"
+                    android:text="Brevo"
+                    android:textColor="#FFFFFF"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <!-- VText -->
+            <LinearLayout
+                android:id="@+id/tile_jobs"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center"
+                android:orientation="vertical"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_weight="1"
+                app:layout_constraintStart_toEndOf="@+id/tile_nav"
+                app:layout_constraintTop_toBottomOf="@+id/tile_bank">
+
+                <ImageView
+                    android:id="@+id/btn_jobs"
+                    android:layout_width="46dp"
+                    android:layout_height="46dp"
+                    android:contentDescription="@null"
+                    android:src="@drawable/image_navigation_vacancy" />
+
+                <TextView
+                    android:id="@+id/tv_jobs"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:gravity="center"
+                    android:includeFontPadding="false"
+                    android:text="Brevo"
+                    android:textColor="#FFFFFF"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- RText Text 5 Text -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/quick_row_5"
+            android:layout_width="549dp"
+            android:layout_height="74dp"
+            android:layout_marginBottom="8dp"
+            android:paddingStart="18dp"
+            android:paddingEnd="19dp"
+            app:layout_constraintBottom_toTopOf="@+id/scroll_indicator"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintWidth_max="680dp">
+
+            <!-- 1 -->
+            <LinearLayout
+                android:id="@+id/tile_transport"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="vertical"
+                app:layout_constraintEnd_toStartOf="@+id/tile_home"
+                app:layout_constraintHorizontal_chainStyle="spread"
+                app:layout_constraintHorizontal_weight="1"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageView
+                    android:id="@+id/btn_transport"
+                    android:layout_width="46dp"
+                    android:layout_height="46dp"
+                    android:contentDescription="@null"
+                    android:src="@drawable/image_navigation_transport" />
+
+                <TextView
+                    android:id="@+id/tv_transport"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:gravity="center"
+                    android:includeFontPadding="false"
+                    android:text="Brevo"
+                    android:textColor="#FFFFFF"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <!-- 2 -->
+            <LinearLayout
+                android:id="@+id/tile_home"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="vertical"
+                app:layout_constraintEnd_toStartOf="@+id/tile_business"
+                app:layout_constraintHorizontal_weight="1"
+                app:layout_constraintStart_toEndOf="@+id/tile_transport"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageView
+                    android:id="@+id/btn_home"
+                    android:layout_width="46dp"
+                    android:layout_height="46dp"
+                    android:contentDescription="@null"
+                    android:src="@drawable/image_navigation_home" />
+
+                <TextView
+                    android:id="@+id/tv_home"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:gravity="center"
+                    android:includeFontPadding="false"
+                    android:text="Brevo"
+                    android:textColor="#FFFFFF"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <!-- 3 -->
+            <LinearLayout
+                android:id="@+id/tile_business"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="vertical"
+                app:layout_constraintEnd_toStartOf="@+id/tile_work"
+                app:layout_constraintHorizontal_weight="1"
+                app:layout_constraintStart_toEndOf="@+id/tile_home"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageView
+                    android:id="@+id/btn_business"
+                    android:layout_width="46dp"
+                    android:layout_height="46dp"
+                    android:contentDescription="@null"
+                    android:src="@drawable/image_navigation_business" />
+
+                <TextView
+                    android:id="@+id/tv_business"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:gravity="center"
+                    android:includeFontPadding="false"
+                    android:text="Brevo"
+                    android:textColor="#FFFFFF"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <!-- 4 -->
+            <LinearLayout
+                android:id="@+id/tile_work"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="vertical"
+                app:layout_constraintEnd_toStartOf="@+id/tile_service"
+                app:layout_constraintHorizontal_weight="1.4"
+                app:layout_constraintStart_toEndOf="@+id/tile_business"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageView
+                    android:id="@+id/btn_work"
+                    android:layout_width="46dp"
+                    android:layout_height="46dp"
+                    android:contentDescription="@null"
+                    android:src="@drawable/image_navigation_my_job" />
+
+                <TextView
+                    android:id="@+id/tv_work"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:gravity="center"
+                    android:includeFontPadding="false"
+                    android:text="Brevo"
+                    android:textColor="#FFFFFF"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <!-- 5 -->
+            <LinearLayout
+                android:id="@+id/tile_service"
+                android:layout_width="83dp"
+                android:layout_height="65dp"
+                android:gravity="center"
+                android:orientation="vertical"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_weight="1.12"
+                app:layout_constraintStart_toEndOf="@+id/tile_work"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageView
+                    android:id="@+id/btn_service"
+                    android:layout_width="46dp"
+                    android:layout_height="46dp"
+                    android:contentDescription="@null"
+                    android:src="@drawable/image_navigation_office_phone" />
+
+                <TextView
+                    android:id="@+id/tv_service"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:gravity="center"
+                    android:includeFontPadding="false"
+                    android:text="Brevo"
+                    android:textColor="#FFFFFF"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- PText -->
+        <View
+            android:id="@+id/scroll_indicator"
+            android:layout_width="110dp"
+            android:layout_height="4dp"
+            android:layout_marginBottom="4dp"
+            android:background="@android:color/white"
+            app:layout_constraintBottom_toTopOf="@+id/bottom_dock"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- NText Text -->
+        <LinearLayout
+            android:id="@+id/bottom_dock"
+            android:layout_width="350dp"
+            android:layout_height="54dp"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.501"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintWidth_max="600dp">
+
+            <ImageView
+                android:id="@+id/btn_dock_phone"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:layout_marginEnd="14dp"
+                android:contentDescription="@null"
+                android:src="@drawable/navigation_icon_phone" />
+
+            <ImageView
+                android:id="@+id/btn_dock_contacts"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:layout_marginEnd="14dp"
+                android:contentDescription="@null"
+                android:src="@drawable/navigation_icon_contacts" />
+
+            <ImageView
+                android:id="@+id/btn_dock_apps"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:layout_marginEnd="14dp"
+                android:contentDescription="@null"
+                android:src="@drawable/navigation_icon_home" />
+
+            <ImageView
+                android:id="@+id/btn_dock_mail"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:layout_marginEnd="14dp"
+                android:contentDescription="@null"
+                android:src="@drawable/navigation_icon_messages" />
+
+            <ImageView
+                android:id="@+id/btn_dock_settings"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:contentDescription="@null"
+                android:src="@drawable/navigation_icon_settings" />
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

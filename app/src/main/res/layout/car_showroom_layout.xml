@@ -1,0 +1,508 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/car_showroom_layout"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="@drawable/car_showroom_bg"
+    android:clickable="true">
+
+    <com.brevo.mobile.launcher.util.PercentRecyclerView
+        android:id="@+id/cars_rc"
+        android:layout_width="0.0dip"
+        android:layout_height="0.0dip"
+        android:orientation="horizontal"
+        app:itemHeightPercent="1.0"
+        app:itemWidthPercent="0.1680"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.2350"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:fontFamily="@font/akrobat_extra_bold"
+        android:text="VYBERITE TsVET T/S"
+        android:textAllCaps="true"
+        android:textColor="#99ffffff"
+        android:textSize="@dimen/_8sdp"
+        app:layout_constraintLeft_toLeftOf="@id/colors_palette"
+        app:layout_constraintRight_toRightOf="@id/colors_palette"
+        app:layout_constraintTop_toBottomOf="@id/colors_palette" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/_10sdp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toTopOf="@id/capacity_container"
+        app:layout_constraintRight_toRightOf="@id/colors_palette"
+        app:layout_constraintStart_toStartOf="@+id/colors_palette">
+
+        <ImageView
+            android:layout_width="@dimen/_11sdp"
+            android:layout_height="@dimen/_11sdp"
+            android:layout_marginRight="@dimen/_7sdp"
+            android:src="@drawable/car_showroom_painting_ic" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/akrobat_extra_bold"
+            android:text="POKRASKA"
+            android:textAllCaps="true"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_10sdp" />
+    </LinearLayout>
+    <GridLayout
+        android:id="@+id/colors_palette"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:columnCount="4"
+        android:rowCount="4"
+        android:alignmentMode="alignMargins"
+        android:useDefaultMargins="false"
+        app:layout_constraintStart_toStartOf="@id/colors_left_line"
+        app:layout_constraintTop_toTopOf="@id/top_line_configurations"
+        app:layout_constraintWidth_percent="0.1460"
+        android:layout_marginStart="@dimen/_10sdp"
+        android:layout_marginTop="@dimen/_6sdp"
+        android:layout_marginEnd="@dimen/_6sdp"
+        android:layout_marginBottom="@dimen/_10sdp">
+
+
+        <!-- 16 Text Text -->
+        <View style="@style/CarColorSwatch" android:background="#101010" android:tag="0"/>
+        <View style="@style/CarColorSwatch" android:background="#F5F5F5" android:tag="1"/>
+        <View style="@style/CarColorSwatch" android:background="#B0BEC5" android:tag="2"/>
+        <View style="@style/CarColorSwatch" android:background="#616161" android:tag="3"/>
+
+        <View style="@style/CarColorSwatch" android:background="#C62828" android:tag="4"/>
+        <View style="@style/CarColorSwatch" android:background="#7F1D1D" android:tag="5"/>
+        <View style="@style/CarColorSwatch" android:background="#F9A825" android:tag="6"/>
+        <View style="@style/CarColorSwatch" android:background="#FB8C00" android:tag="7"/>
+
+        <View style="@style/CarColorSwatch" android:background="#2E7D32" android:tag="8"/>
+        <View style="@style/CarColorSwatch" android:background="#1B5E20" android:tag="9"/>
+        <View style="@style/CarColorSwatch" android:background="#1565C0" android:tag="10"/>
+        <View style="@style/CarColorSwatch" android:background="#0D47A1" android:tag="11"/>
+
+        <View style="@style/CarColorSwatch" android:background="#6D4C41" android:tag="12"/>
+        <View style="@style/CarColorSwatch" android:background="#D7CCC8" android:tag="13"/>
+        <View style="@style/CarColorSwatch" android:background="#4FC3F7" android:tag="14"/>
+        <View style="@style/CarColorSwatch" android:background="#8E24AA" android:tag="15"/>
+    </GridLayout>
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/colors_left_line"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.8208" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/_10sdp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toTopOf="@id/capacity_container"
+        app:layout_constraintLeft_toLeftOf="@id/capacity_container">
+
+        <ImageView
+            android:layout_width="@dimen/_11sdp"
+            android:layout_height="@dimen/_11sdp"
+            android:src="@drawable/car_showroom_info_ic" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/_2sdp"
+            android:fontFamily="@font/akrobat_extra_bold"
+            android:text="KhARAKTERISTIKI T/S"
+            android:textAllCaps="true"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_10sdp" />
+    </LinearLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/capacity_container"
+        android:layout_width="0.0dip"
+        android:layout_height="0.0dip"
+        android:background="@drawable/car_showroom_configurations_bg"
+        app:layout_constraintHeight_percent="0.0917"
+        app:layout_constraintLeft_toLeftOf="@id/left_line"
+        app:layout_constraintTop_toTopOf="@id/top_line_configurations"
+        app:layout_constraintWidth_percent="0.2932">
+
+        <ImageView
+            android:id="@+id/capacity_ic"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/_7sdp"
+            android:adjustViewBounds="true"
+            android:src="@drawable/car_showroom_capacity_ic"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintWidth_percent="0.1332" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/_7sdp"
+            android:gravity="left"
+            android:orientation="vertical"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toRightOf="@id/capacity_ic"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/akrobat_extra_bold"
+                android:letterSpacing="0.005"
+                android:text="VMESTIMOST BAKA"
+                android:textAllCaps="true"
+                android:textColor="#99ffffff"
+                android:textSize="@dimen/_7sdp" />
+
+            <TextView
+                android:id="@+id/capacity"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/akrobat_extra_bold"
+                android:letterSpacing="0.005"
+                android:text="100 liters"
+                android:textAllCaps="true"
+                android:textColor="#ffffffff"
+                android:textSize="@dimen/_9sdp" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/speed_container"
+        android:layout_width="0.0dip"
+        android:layout_height="0.0dip"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:background="@drawable/car_showroom_configurations_bg"
+        app:layout_constraintHeight_percent="0.0917"
+        app:layout_constraintLeft_toLeftOf="@id/left_line"
+        app:layout_constraintTop_toBottomOf="@id/capacity_container"
+        app:layout_constraintWidth_percent="0.2932">
+
+        <ImageView
+            android:id="@+id/speed_ic"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/_7sdp"
+            android:adjustViewBounds="true"
+            android:src="@drawable/car_showroom_speed_ic"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintWidth_percent="0.1332" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/_7sdp"
+            android:gravity="left"
+            android:orientation="vertical"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toRightOf="@id/speed_ic"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/akrobat_extra_bold"
+                android:letterSpacing="0.005"
+                android:text="Speed"
+                android:textAllCaps="true"
+                android:textColor="#99ffffff"
+                android:textSize="@dimen/_7sdp" />
+
+            <TextView
+                android:id="@+id/speed"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/akrobat_extra_bold"
+                android:letterSpacing="0.005"
+                android:text="324 km/h"
+                android:textColor="#ffffffff"
+                android:textSize="@dimen/_9sdp" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/trunk_capacity_container"
+        android:layout_width="0.0dip"
+        android:layout_height="0.0dip"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:background="@drawable/car_showroom_configurations_bg"
+        app:layout_constraintHeight_percent="0.0917"
+        app:layout_constraintLeft_toLeftOf="@id/left_line"
+        app:layout_constraintTop_toBottomOf="@id/speed_container"
+        app:layout_constraintWidth_percent="0.2932">
+
+        <ImageView
+            android:id="@+id/trunk_capacity_ic"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/_7sdp"
+            android:adjustViewBounds="true"
+            android:src="@drawable/car_showroom_trunk_capacity_ic"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintWidth_percent="0.1332" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/_7sdp"
+            android:gravity="left"
+            android:orientation="vertical"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toRightOf="@id/trunk_capacity_ic"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/akrobat_extra_bold"
+                android:letterSpacing="0.005"
+                android:text="Brevo"
+                android:textAllCaps="true"
+                android:textColor="#99ffffff"
+                android:textSize="@dimen/_7sdp" />
+
+            <TextView
+                android:id="@+id/trunk_capacity"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/akrobat_extra_bold"
+                android:letterSpacing="0.005"
+                android:text="8 slot(s)"
+                android:textColor="#ffffffff"
+                android:textSize="@dimen/_9sdp" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/top_line_configurations"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.2888" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/left_line"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.0166" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="@id/buy_button"
+        app:layout_constraintLeft_toRightOf="@id/buy_button"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/buy_button">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/akrobat_extra_bold"
+            android:letterSpacing="0.005"
+            android:lineSpacingMultiplier="0.934"
+            android:text="Your wallet"
+            android:textAllCaps="true"
+            android:textColor="#baffffff"
+            android:textSize="@dimen/_8sdp" />
+
+        <TextView
+            android:id="@+id/balance"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/akrobat_extra_bold"
+            android:letterSpacing="0.005"
+            android:lineSpacingMultiplier="0.934"
+            android:text="₽300.000"
+            android:textAllCaps="true"
+            android:textColor="#ffffffff"
+            android:textSize="@dimen/_12sdp" />
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/exit_button"
+        android:layout_width="0.0dip"
+        android:layout_height="0.0dip"
+        android:src="@drawable/car_showroom_arrow_ic"
+        app:layout_constraintBottom_toBottomOf="@id/test_drive_button"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="@id/car_showroom_type_left_line"
+        app:layout_constraintTop_toTopOf="@id/test_drive_button"
+        app:layout_constraintWidth_percent="0.0495" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/car_showroom_type_left_line"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.1072" />
+
+    <LinearLayout
+        android:id="@+id/car_showroom_type_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="left"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="@id/test_drive_button"
+        app:layout_constraintLeft_toLeftOf="@id/car_showroom_type_left_line"
+        app:layout_constraintTop_toTopOf="@id/test_drive_button">
+
+        <TextView
+            android:id="@+id/car_showroom_type"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/akrobat_black"
+            android:text="MOTOSALON"
+            android:textAllCaps="true"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_10sdp" />
+
+        <TextView
+            android:id="@+id/car_showroom_class"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/akrobat_extra_bold"
+            android:text="Brevo"
+            android:textColor="#ffe0e0e0"
+            android:textSize="@dimen/_9sdp" />
+    </LinearLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/test_drive_button"
+        android:layout_width="0.0dip"
+        android:layout_height="0.0dip"
+        android:layout_marginRight="@dimen/_8sdp"
+        android:background="@drawable/car_showroom_test_drive_button_bg"
+        app:layout_constraintBottom_toBottomOf="@id/car_price_container"
+        app:layout_constraintRight_toLeftOf="@id/car_price_container"
+        app:layout_constraintTop_toTopOf="@id/car_price_container"
+        app:layout_constraintWidth_percent="0.1541">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/akrobat_extra_bold"
+            android:letterSpacing="0.005"
+            android:lineSpacingMultiplier="0.934"
+            android:text="TEST DRAYV"
+            android:textAllCaps="true"
+            android:textColor="#fffadb87"
+            android:textSize="@dimen/_11sdp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/buy_button"
+        android:layout_width="0.0dip"
+        android:layout_height="0.0dip"
+        android:layout_marginLeft="@dimen/_8sdp"
+        android:background="@drawable/car_showroom_buy_button_bg"
+        app:layout_constraintBottom_toBottomOf="@id/car_price_container"
+        app:layout_constraintLeft_toRightOf="@id/car_price_container"
+        app:layout_constraintTop_toTopOf="@id/car_price_container"
+        app:layout_constraintWidth_percent="0.1541">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/akrobat_extra_bold"
+            android:letterSpacing="0.005"
+            android:lineSpacingMultiplier="0.934"
+            android:text="KUPIT"
+            android:textAllCaps="true"
+            android:textColor="#ff74c87c"
+            android:textSize="@dimen/_11sdp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/car_price_container"
+        android:layout_width="0.0dip"
+        android:layout_height="0.0dip"
+        android:background="@drawable/car_showroom_price_bg"
+        app:layout_constraintHeight_percent="0.1111"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/top_line"
+        app:layout_constraintWidth_percent="0.18125">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/akrobat_extra_bold"
+                android:letterSpacing="0.005"
+                android:lineSpacingMultiplier="0.934"
+                android:text="STOIMOST T/S"
+                android:textAllCaps="true"
+                android:textColor="#baffffff"
+                android:textSize="@dimen/_8sdp" />
+
+            <TextView
+                android:id="@+id/car_price"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/akrobat_extra_bold"
+                android:letterSpacing="0.005"
+                android:lineSpacingMultiplier="0.934"
+                android:text="₽300.000"
+                android:textAllCaps="true"
+                android:textColor="#ffffffff"
+                android:textSize="@dimen/_11sdp" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/top_line"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.0351" />
+
+    <!-- Presets stored directly in layout (palette + cars) -->
+    <TextView
+        android:id="@+id/car_showroom_presets_json"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:visibility="gone"
+        android:text="{&quot;colors&quot;: [&quot;#FFFFFF&quot;, &quot;#101010&quot;, &quot;#BFC3C7&quot;, &quot;#5D5D5D&quot;, &quot;#C62828&quot;, &quot;#8E0000&quot;, &quot;#1565C0&quot;, &quot;#0D47A1&quot;, &quot;#2E7D32&quot;, &quot;#1B5E20&quot;, &quot;#F9A825&quot;, &quot;#FF8F00&quot;, &quot;#6D4C41&quot;, &quot;#212121&quot;, &quot;#D7CCC8&quot;, &quot;#7B1FA2&quot;], &quot;cars&quot;: [{&quot;model&quot;: 411, &quot;name&quot;: &quot;Infernus&quot;, &quot;price&quot;: 300000, &quot;speed&quot;: 320, &quot;fuel&quot;: 100, &quot;trunk&quot;: 8}, {&quot;model&quot;: 451, &quot;name&quot;: &quot;Turismo&quot;, &quot;price&quot;: 280000, &quot;speed&quot;: 310, &quot;fuel&quot;: 95, &quot;trunk&quot;: 6}, {&quot;model&quot;: 415, &quot;name&quot;: &quot;Cheetah&quot;, &quot;price&quot;: 260000, &quot;speed&quot;: 305, &quot;fuel&quot;: 90, &quot;trunk&quot;: 6}, {&quot;model&quot;: 541, &quot;name&quot;: &quot;Bullet&quot;, &quot;price&quot;: 350000, &quot;speed&quot;: 330, &quot;fuel&quot;: 105, &quot;trunk&quot;: 6}, {&quot;model&quot;: 429, &quot;name&quot;: &quot;Banshee&quot;, &quot;price&quot;: 240000, &quot;speed&quot;: 300, &quot;fuel&quot;: 85, &quot;trunk&quot;: 5}, {&quot;model&quot;: 560, &quot;name&quot;: &quot;Sultan&quot;, &quot;price&quot;: 220000, &quot;speed&quot;: 290, &quot;fuel&quot;: 75, &quot;trunk&quot;: 8}, {&quot;model&quot;: 562, &quot;name&quot;: &quot;Elegy&quot;, &quot;price&quot;: 230000, &quot;speed&quot;: 295, &quot;fuel&quot;: 80, &quot;trunk&quot;: 7}, {&quot;model&quot;: 559, &quot;name&quot;: &quot;Jester&quot;, &quot;price&quot;: 210000, &quot;speed&quot;: 285, &quot;fuel&quot;: 70, &quot;trunk&quot;: 6}, {&quot;model&quot;: 402, &quot;name&quot;: &quot;Buffalo&quot;, &quot;price&quot;: 200000, &quot;speed&quot;: 280, &quot;fuel&quot;: 70, &quot;trunk&quot;: 7}, {&quot;model&quot;: 522, &quot;name&quot;: &quot;NRG-500&quot;, &quot;price&quot;: 150000, &quot;speed&quot;: 270, &quot;fuel&quot;: 40, &quot;trunk&quot;: 0}]}" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

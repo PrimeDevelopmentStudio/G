@@ -1,0 +1,10 @@
+<resources>
+    <dimen name="fab_margin">16dp</dimen>
+
+    <dimen name="hud_margin_start">16dp</dimen>
+    <dimen name="hud_margin_top">8dp</dimen>
+    <dimen name="taxi_notification_screen_padding">18dp</dimen>
+    <dimen name="taxi_notification_bottom_padding">16dp</dimen>
+    <dimen name="hud_margin_screen">14dp</dimen>
+    <dimen name="hud_minimap_size">118dp</dimen>
+</resources>

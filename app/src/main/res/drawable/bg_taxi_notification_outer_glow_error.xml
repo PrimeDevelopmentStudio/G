@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:left="8dp" android:top="8dp" android:right="8dp" android:bottom="2dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="100dp" />
+            <gradient android:angle="0"
+                android:startColor="@color/taxi_error_glow_soft"
+                android:centerColor="#22FF6B86"
+                android:endColor="@color/taxi_error_glow_soft" />
+        </shape>
+    </item>
+    <item android:left="2dp" android:top="2dp" android:right="2dp" android:bottom="2dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="100dp" />
+            <stroke android:width="1dp" android:color="@color/taxi_error_glow_edge" />
+            <solid android:color="#08FF526A" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,45 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Shadow -->
+    <path
+        android:fillColor="#241007"
+        android:fillAlpha="0.28"
+        android:pathData="M22,10h52a12,12 0 0 1 12,12v52a12,12 0 0 1 -12,12h-52a12,12 0 0 1 -12,-12v-52a12,12 0 0 1 12,-12z"/>
+
+    <!-- Main -->
+    <path
+        android:fillColor="#F2B84B"
+        android:pathData="M20,8h56a14,14 0 0 1 14,14v56a14,14 0 0 1 -14,14h-56a14,14 0 0 1 -14,-14v-56a14,14 0 0 1 14,-14z"/>
+
+    <!-- Inner glow -->
+    <path
+        android:fillColor="#FFE7B5"
+        android:fillAlpha="0.18"
+        android:pathData="M24,12h48a12,12 0 0 1 12,12v48a12,12 0 0 1 -12,12h-48a12,12 0 0 1 -12,-12v-48a12,12 0 0 1 12,-12z"/>
+
+    <!-- Burj-like tower -->
+    <path
+        android:fillColor="#FFF6E7"
+        android:pathData="M30,26h10a5,5 0 0 1 5,5v38a5,5 0 0 1 -5,5h-10a5,5 0 0 1 -5,-5v-38a5,5 0 0 1 5,-5z"/>
+
+    <!-- Slim antenna -->
+    <path
+        android:fillColor="#FFF6E7"
+        android:pathData="M35,18h2v8h-2z"/>
+
+    <!-- Mid tower -->
+    <path
+        android:fillColor="#FFF6E7"
+        android:pathData="M48,34h10a5,5 0 0 1 5,5v30a5,5 0 0 1 -5,5h-10a5,5 0 0 1 -5,-5v-30a5,5 0 0 1 5,-5z"/>
+
+    <!-- Small blocks -->
+    <path
+        android:fillColor="#FFF6E7"
+        android:pathData="M66,44h8a4,4 0 0 1 4,4v22a4,4 0 0 1 -4,4h-8a4,4 0 0 1 -4,-4v-22a4,4 0 0 1 4,-4z"/>
+
+
+</vector>

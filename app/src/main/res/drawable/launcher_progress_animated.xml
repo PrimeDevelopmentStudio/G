@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- BACKGROUND -->
+    <item android:id="@android:id/background">
+        <shape android:shape="rectangle">
+            <corners android:radius="8dp"/>
+            <solid android:color="#33000000"/>
+        </shape>
+    </item>
+
+    <!-- SECONDARY PROGRESS -->
+    <item android:id="@android:id/secondaryProgress">
+        <clip>
+            <shape android:shape="rectangle">
+                <corners android:radius="8dp"/>
+                <gradient
+                    android:startColor="#5533B5E5"
+                    android:endColor="#5533B5E5"
+                    android:angle="0"/>
+            </shape>
+        </clip>
+    </item>
+
+    <!-- MAIN PROGRESS -->
+    <item android:id="@android:id/progress">
+
+        <clip>
+            <layer-list>
+
+                <!-- Text Text -->
+                <item>
+                    <shape android:shape="rectangle">
+                        <corners android:radius="8dp"/>
+
+                        <gradient
+                            android:startColor="#00E5FF"
+                            android:centerColor="#2979FF"
+                            android:endColor="#651FFF"
+                            android:angle="0"/>
+                    </shape>
+                </item>
+
+                <!-- shine overlay -->
+                <item>
+                    <shape android:shape="rectangle">
+                        <corners android:radius="8dp"/>
+
+                        <gradient
+                            android:startColor="#55FFFFFF"
+                            android:centerColor="#11FFFFFF"
+                            android:endColor="#00FFFFFF"
+                            android:angle="90"/>
+                    </shape>
+                </item>
+
+            </layer-list>
+        </clip>
+
+    </item>
+
+</layer-list>

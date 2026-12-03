@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="36dp"
+    android:width="36dp"
+    android:viewportWidth="36"
+    android:viewportHeight="36">
+    <path
+        android:fillColor="@drawable/_bp_tasks_page_collect_button_icon__0_res_0x7f08019e"
+        android:pathData="M8.151,5.064L17.703,8.475C17.801,8.51 17.901,8.526 18,8.526C18.1,8.526 18.2,8.51 18.297,8.475L27.85,5.064C28.157,4.955 28.376,4.684 28.415,4.365C28.454,4.046 28.307,3.732 28.035,3.554L22.824,0.143C22.629,0.015 22.389,-0.029 22.16,0.019C21.93,0.067 21.73,0.205 21.606,0.401L18,6.065L14.395,0.401C14.27,0.205 14.07,0.067 13.841,0.019C13.612,-0.029 13.372,0.015 13.176,0.143L7.966,3.554C7.693,3.732 7.546,4.046 7.586,4.365C7.625,4.684 7.843,4.955 8.151,5.064Z"/>
+    <path
+        android:fillColor="@drawable/_bp_tasks_page_collect_button_icon__1_res_0x7f08019f"
+        android:pathData="M10.421,13.633V20.473L14.211,19.213V14.893L10.421,13.633Z"/>
+    <path
+        android:fillColor="@drawable/_bp_tasks_page_collect_button_icon__2_res_0x7f0801a0"
+        android:pathData="M17.062,10.26L17.053,10.257V13.263H18.948V10.257L18.938,10.26C18.635,10.364 18.322,10.421 18,10.421C17.678,10.421 17.365,10.364 17.062,10.26Z"/>
+    <path
+        android:fillColor="@drawable/_bp_tasks_page_collect_button_icon__3_res_0x7f0801a1"
+        android:pathData="M35.053,7.579H26.441L20.842,9.58V13.212L26.227,11.417C26.515,11.321 26.833,11.368 27.08,11.547C27.328,11.726 27.474,12.011 27.474,12.316V15.158H35.053C35.576,15.158 36,14.734 36,14.21V8.526C36,8.005 35.574,7.579 35.053,7.579Z"/>
+    <path
+        android:fillColor="@drawable/_bp_tasks_page_collect_button_icon__4_res_0x7f0801a2"
+        android:pathData="M18.948,20.842H17.053V36H18.948V20.842Z"/>
+    <path
+        android:fillColor="@drawable/_bp_tasks_page_collect_button_icon__5_res_0x7f0801a3"
+        android:pathData="M19.895,15.158H16.105V18.947H19.895V15.158Z"/>
+    <path
+        android:fillColor="@drawable/_bp_tasks_page_collect_button_icon__6_res_0x7f0801a4"
+        android:pathData="M27.474,21.789C27.474,22.093 27.332,22.377 27.076,22.557C26.827,22.732 26.515,22.787 26.223,22.69C26.202,22.682 20.842,20.889 20.842,20.889V36H32.211C33.253,36 34.105,35.147 34.105,34.105V17.053H27.474L27.474,21.789Z"/>
+    <path
+        android:fillColor="@drawable/_bp_tasks_page_collect_button_icon__7_res_0x7f0801a5"
+        android:pathData="M8.924,22.557C8.669,22.377 8.527,22.093 8.527,21.789V17.053H1.895V34.105C1.895,35.147 2.748,36 3.79,36H15.158V20.889C15.158,20.889 9.784,22.687 9.777,22.69C9.494,22.784 9.163,22.739 8.924,22.557ZM12.316,32.21C12.316,32.732 11.89,33.158 11.369,33.158H5.684C5.163,33.158 4.737,32.732 4.737,32.21C4.737,31.69 5.163,31.263 5.684,31.263H11.369C11.89,31.263 12.316,31.69 12.316,32.21Z"/>
+    <path
+        android:fillColor="@drawable/_bp_tasks_page_collect_button_icon__8_res_0x7f0801a6"
+        android:pathData="M21.79,14.893V19.212L25.579,20.475V13.63L21.79,14.893Z"/>
+    <path
+        android:fillColor="@drawable/_bp_tasks_page_collect_button_icon__9_res_0x7f0801a7"
+        android:pathData="M0.948,7.579C0.427,7.579 0,8.005 0,8.526V14.21C0,14.732 0.427,15.158 0.948,15.158H8.527V12.316C8.527,12.013 8.669,11.728 8.924,11.548C9.171,11.368 9.483,11.321 9.777,11.416L15.158,13.216V9.578L9.559,7.579L0.948,7.579Z"/>
+</vector>
